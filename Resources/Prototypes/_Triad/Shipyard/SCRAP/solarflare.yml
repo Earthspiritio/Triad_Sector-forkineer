@@ -6,8 +6,8 @@
   id: SolarFlare
   parent: BaseVessel
   name: LGO-SASM Solarflare
-  description: Old station solar arrays laid useless in junkyards across multiple sectors, this "vessel" being the result of one of those solar arrays being turned into a mobile defense array given thrusters.
-  price: 65000
+  description: Old station solar arrays laid useless in junkyards across multiple sectors, with this 'vessel' being turned into a missile array, albiet missing a few crucial parts from its service in other sectors.
+  price: 90000
   category: Medium
   group: Scrap
   shuttlePath: /SharedMaps/_Triad/Shuttles/SCRAP/solarflare.yml
