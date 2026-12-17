@@ -4,8 +4,8 @@ meta:
   engineVersion: 289.0.8
   forkId: ""
   forkVersion: ""
-  time: 12/15/2026 08:11:40
-  entityCount: 985
+  time: 12/17/2026 13:37:03
+  entityCount: 984
 maps: []
 grids:
 - 1
@@ -57,7 +57,7 @@ entities:
       chunks:
         0,0:
           ind: 0,0
-          tiles: AAAAAAAAAAEAAAAAAAACAAAAAAAAAwAAAAAAAAMAAAAAAAADAAAAAAAAAgAAAAAAAAEAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAABAAAAAAAABQAAAAAAAAYAAAAAAAAHAAAAAAAABwAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAMAAAAAAAAIAAAAAAAAAwAAAAAAAAEAAAAAAAABAAAAAAAAAwAAAAAAAAMAAAAAAAADAAAAAAAAAQAAAAAAAAkAAAAAAAAGAAAAAAAABwAAAAAAAAcAAAAAAAAAAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAoAAAAAAAAKAAAAAAAACgAAAAAAAAEAAAAAAAADAAAAAAAAAwAAAAAAAAsAAAAAAAAHAAAAAAAADAAAAAAAAAMAAAAAAAADAAAAAAAAAwAAAAAAAAMAAAAAAAADAAAAAAAAAwAAAAAAAAMAAAAAAAAKAAAAAAAACgAAAAAAAAoAAAAAAAABAAAAAAAAAwAAAAAAAAgAAAAAAAADAAAAAAAABwAAAAAAAAAAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAACgAAAAAAAAoAAAAAAAAKAAAAAAAAAQAAAAAAAAMAAAAAAAADAAAAAAAADQAAAAAAAAcAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAADAAAAAAAACAAAAAAAAAMAAAAAAAABAAAAAAAAAQAAAAAAAAoAAAAAAAABAAAAAAAACgAAAAAAAAEAAAAAAAAOAAAAAAAABgAAAAAAAAcAAAAAAAAHAAAAAAAAAAAAAAAAAAEAAAAAAAACAAAAAAAAAwAAAAAAAAMAAAAAAAADAAAAAAAAAgAAAAAAAAEAAAAAAAADAAAAAAAAAwAAAAAAAAMAAAAAAAABAAAAAAAADwAAAAAAAAYAAAAAAAAHAAAAAAAABwAAAAAAAAAAAAAAAAABAAAAAAAADgAAAAAAAAcAAAAAAAAGAAAAAAAABwAAAAAAABAAAAAAAAABAAAAAAAAAwAAAAAAAAMAAAAAAAADAAAAAAAAAQAAAAAAAAcAAAAAAAAGAAAAAAAABwAAAAAAAAcAAAAAAAAAAAAAAAAAAQAAAAAAAA8AAAAAAAAHAAAAAAAABgAAAAAAAAcAAAAAAAARAAAAAAAAAQAAAAAAAAMAAAAAAAADAAAAAAAAAwAAAAAAAAEAAAAAAAAHAAAAAAAABgAAAAAAAAcAAAAAAAAHAAAAAAAAAAAAAAAAAAEAAAAAAAAHAAAAAAAABwAAAAAAAAYAAAAAAAAHAAAAAAAABwAAAAAAABAAAAAAAAADAAAAAAAAAwAAAAAAAAMAAAAAAAAOAAAAAAAABwAAAAAAAAYAAAAAAAAHAAAAAAAABwAAAAAAAAEAAAAAAAABAAAAAAAABwAAAAAAAAcAAAAAAAAGAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAAYAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAGAAAAAAAABwAAAAAAAAcAAAAAAAABAAAAAAAAAgAAAAAAAAcAAAAAAAAHAAAAAAAABgAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAGAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABgAAAAAAAAcAAAAAAAAHAAAAAAAAAQAAAAAAAAIAAAAAAAAHAAAAAAAAEgAAAAAAAAIAAAAAAAATAAAAAAAAEwAAAAAAABMAAAAAAAATAAAAAAAAAgAAAAAAABMAAAAAAAATAAAAAAAAEwAAAAAAAAIAAAAAAAAUAAAAAAAABwAAAAAAAAEAAAAAAAABAAAAAAAABwAAAAAAAAcAAAAAAAAGAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAABUAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAVAAAAAAAABwAAAAAAAAcAAAAAAAABAAAAAAAAAQAAAAAAAAcAAAAAAAAHAAAAAAAABgAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAAAQAAAAAAAAIAAAAAAAAHAAAAAAAABwAAAAAAAAYAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAA==
+          tiles: AAAAAAAAAAEAAAAAAAACAAAAAAAAAwAAAAAAAAMAAAAAAAADAAAAAAAAAQAAAAAAAAEAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAABAAAAAAAABQAAAAAAAAYAAAAAAAAHAAAAAAAABwAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAMAAAAAAAAIAAAAAAAAAwAAAAAAAAEAAAAAAAABAAAAAAAAAwAAAAAAAAMAAAAAAAADAAAAAAAAAQAAAAAAAAkAAAAAAAAGAAAAAAAABwAAAAAAAAcAAAAAAAAAAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAoAAAAAAAAKAAAAAAAACgAAAAAAAAEAAAAAAAADAAAAAAAAAwAAAAAAAAsAAAAAAAAHAAAAAAAADAAAAAAAAAMAAAAAAAADAAAAAAAAAwAAAAAAAAMAAAAAAAADAAAAAAAAAwAAAAAAAAMAAAAAAAAKAAAAAAAACgAAAAAAAAoAAAAAAAABAAAAAAAAAwAAAAAAAAgAAAAAAAADAAAAAAAABwAAAAAAAAAAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAACgAAAAAAAAoAAAAAAAAKAAAAAAAAAQAAAAAAAAMAAAAAAAADAAAAAAAADQAAAAAAAAcAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAADAAAAAAAACAAAAAAAAAMAAAAAAAABAAAAAAAAAQAAAAAAAAoAAAAAAAABAAAAAAAACgAAAAAAAAEAAAAAAAAOAAAAAAAABgAAAAAAAAcAAAAAAAAHAAAAAAAAAAAAAAAAAAEAAAAAAAACAAAAAAAAAwAAAAAAAAMAAAAAAAADAAAAAAAAAQAAAAAAAAEAAAAAAAADAAAAAAAAAwAAAAAAAAMAAAAAAAABAAAAAAAADwAAAAAAAAYAAAAAAAAHAAAAAAAABwAAAAAAAAAAAAAAAAABAAAAAAAADgAAAAAAAAcAAAAAAAAGAAAAAAAABwAAAAAAABAAAAAAAAABAAAAAAAAAwAAAAAAAAMAAAAAAAADAAAAAAAAAQAAAAAAAAcAAAAAAAAGAAAAAAAABwAAAAAAAAcAAAAAAAAAAAAAAAAAAQAAAAAAAA8AAAAAAAAHAAAAAAAABgAAAAAAAAcAAAAAAAARAAAAAAAAAQAAAAAAAAMAAAAAAAADAAAAAAAAAwAAAAAAAAEAAAAAAAAHAAAAAAAABgAAAAAAAAcAAAAAAAAHAAAAAAAAAAAAAAAAAAEAAAAAAAAHAAAAAAAABwAAAAAAAAYAAAAAAAAHAAAAAAAABwAAAAAAABAAAAAAAAADAAAAAAAAAwAAAAAAAAMAAAAAAAAOAAAAAAAABwAAAAAAAAYAAAAAAAAHAAAAAAAABwAAAAAAAAEAAAAAAAABAAAAAAAABwAAAAAAAAcAAAAAAAAGAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAAYAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAGAAAAAAAABwAAAAAAAAcAAAAAAAABAAAAAAAAAgAAAAAAAAcAAAAAAAAHAAAAAAAABgAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAGAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABgAAAAAAAAcAAAAAAAAHAAAAAAAAAQAAAAAAAAIAAAAAAAAHAAAAAAAAEgAAAAAAAAIAAAAAAAATAAAAAAAAEwAAAAAAABMAAAAAAAATAAAAAAAAAgAAAAAAABMAAAAAAAATAAAAAAAAEwAAAAAAAAIAAAAAAAAUAAAAAAAABwAAAAAAAAEAAAAAAAABAAAAAAAABwAAAAAAAAcAAAAAAAAGAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAABUAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAVAAAAAAAABwAAAAAAAAcAAAAAAAABAAAAAAAAAQAAAAAAAAcAAAAAAAAHAAAAAAAABgAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAAAQAAAAAAAAIAAAAAAAAHAAAAAAAABwAAAAAAAAYAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAAcAAAAAAAAHAAAAAAAABwAAAAAAAA==
           version: 7
         0,-1:
           ind: 0,-1
@@ -100,10 +100,10 @@ entities:
     - type: ThermalSignature
     - type: SpreaderGrid
       spreadQueues:
-        MetalFoam: []
-        Smoke: []
         Kudzu: []
         Puddle: []
+        MetalFoam: []
+        Smoke: []
     - type: Shuttle
       dampingModifier: 0.25
     - type: GridPathfinding
@@ -837,7 +837,7 @@ entities:
       pos: -0.5,-3.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -19101.975
+      secondsUntilStateChange: -20101.498
     - type: DeviceLinkSource
       lastSignals:
         DoorStatus: True
@@ -894,7 +894,7 @@ entities:
         DoorStatus: True
     - type: Door
       state: Opening
-      secondsUntilStateChange: -18969.541
+      secondsUntilStateChange: -19969.064
 - proto: AmmoBox12_gaugeFlare
   entities:
   - uid: 16
@@ -1242,16 +1242,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 4.5,5.5
-  - uid: 79
-    components:
-    - type: Transform
-      parent: 1
-      pos: 6.5,5.5
-  - uid: 80
-    components:
-    - type: Transform
-      parent: 1
-      pos: 6.5,6.5
   - uid: 81
     components:
     - type: Transform
@@ -1282,16 +1272,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 6.5,8.5
-  - uid: 87
-    components:
-    - type: Transform
-      parent: 1
-      pos: 6.5,1.5
-  - uid: 88
-    components:
-    - type: Transform
-      parent: 1
-      pos: 6.5,0.5
   - uid: 89
     components:
     - type: Transform
@@ -2949,16 +2929,11 @@ entities:
     - type: Transform
       parent: 1
       pos: -0.5,-3.5
-  - uid: 298
-    components:
-    - type: Transform
-      parent: 1
-      pos: -1.5,-3.5
   - uid: 299
     components:
     - type: Transform
       parent: 1
-      pos: -1.5,10.5
+      pos: -0.5,9.5
   - uid: 300
     components:
     - type: Transform
@@ -3134,6 +3109,11 @@ entities:
     - type: Transform
       parent: 1
       pos: -1.5,-2.5
+  - uid: 626
+    components:
+    - type: Transform
+      parent: 1
+      pos: -0.5,-2.5
   - uid: 970
     components:
     - type: Transform
@@ -3363,17 +3343,18 @@ entities:
       pos: -0.5,4.5
 - proto: CableTerminal
   entities:
-  - uid: 376
+  - uid: 88
     components:
     - type: Transform
       parent: 1
-      rot: 3.141592653589793 rad
-      pos: -1.5,-3.5
-  - uid: 377
+      rot: -1.5707963267948966 rad
+      pos: -0.5,9.5
+  - uid: 298
     components:
     - type: Transform
       parent: 1
-      pos: -1.5,10.5
+      rot: -1.5707963267948966 rad
+      pos: -0.5,-2.5
 - proto: ChairPilotSeat
   entities:
   - uid: 378
@@ -3570,6 +3551,23 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 7.5,3.5
+- proto: GasPassiveGate
+  entities:
+  - uid: 377
+    components:
+    - type: Transform
+      parent: 1
+      rot: 3.141592653589793 rad
+      pos: -0.5,-16.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 499
+    components:
+    - type: Transform
+      parent: 1
+      pos: -0.5,24.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
 - proto: GasPassiveVent
   entities:
   - uid: 394
@@ -3724,6 +3722,14 @@ entities:
       color: '#990000FF'
 - proto: GasPipeStraight
   entities:
+  - uid: 376
+    components:
+    - type: Transform
+      parent: 1
+      rot: 3.141592653589793 rad
+      pos: 0.5,-13.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
   - uid: 413
     components:
     - type: Transform
@@ -4037,14 +4043,6 @@ entities:
       pos: -0.5,-15.5
     - type: AtmosPipeColor
       color: '#990000FF'
-  - uid: 453
-    components:
-    - type: Transform
-      parent: 1
-      rot: 3.141592653589793 rad
-      pos: -0.5,-16.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
   - uid: 454
     components:
     - type: Transform
@@ -4255,7 +4253,7 @@ entities:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
-      pos: -0.5,24.5
+      pos: 0.5,20.5
     - type: AtmosPipeColor
       color: '#990000FF'
   - uid: 481
@@ -4402,32 +4400,17 @@ entities:
     - type: Transform
       parent: 1
       pos: 0.5,9.5
-- proto: GasPressurePump
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+- proto: GasPressurePumpOn
   entities:
-  - uid: 499
+  - uid: 453
     components:
     - type: Transform
       parent: 1
       pos: 0.5,8.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
-- proto: GasPressurePumpOn
-  entities:
-  - uid: 500
-    components:
-    - type: Transform
-      parent: 1
-      pos: 0.5,-13.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
-  - uid: 501
-    components:
-    - type: Transform
-      parent: 1
-      rot: 3.141592653589793 rad
-      pos: 0.5,20.5
-    - type: AtmosPipeColor
-      color: '#990000FF'
 - proto: GasVentPump
   entities:
   - uid: 502
@@ -4850,24 +4833,12 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 2.5,0.5
-  - uid: 573
-    components:
-    - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: 6.5,0.5
   - uid: 574
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 2.5,6.5
-  - uid: 575
-    components:
-    - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: 6.5,6.5
 - proto: GrilleDiagonal
   entities:
   - uid: 576
@@ -5066,6 +5037,12 @@ entities:
       pos: 10.5,0.5
 - proto: PoweredDimSmallLight
   entities:
+  - uid: 79
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 2.5,1.5
   - uid: 606
     components:
     - type: Transform
@@ -5083,12 +5060,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 0.5,-4.5
-  - uid: 609
-    components:
-    - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: 6.5,1.5
   - uid: 610
     components:
     - type: Transform
@@ -5166,25 +5137,29 @@ entities:
       parent: 1
       rot: 3.141592653589793 rad
       pos: 9.5,-1.5
-  - uid: 623
+- proto: PoweredlightOrange
+  entities:
+  - uid: 575
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 0.5,6.5
-  - uid: 624
+  - uid: 609
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 0.5,0.5
-  - uid: 625
+- proto: PoweredlightSodium
+  entities:
+  - uid: 623
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
       pos: -1.5,4.5
-  - uid: 626
+  - uid: 624
     components:
     - type: Transform
       parent: 1
@@ -5574,6 +5549,12 @@ entities:
     - type: Transform
       parent: 1
       pos: 0.7106907,-1.4630375
+  - uid: 744
+    components:
+    - type: Transform
+      parent: 742
+    - type: Physics
+      canCollide: False
 - proto: ShieldGeneratorSmall
   entities:
   - uid: 689
@@ -5891,22 +5872,15 @@ entities:
       parent: 1
       rot: 3.141592653589793 rad
       pos: 2.5,1.5
-  - uid: 742
-    components:
-    - type: Transform
-      parent: 1
-      rot: 3.141592653589793 rad
-      pos: 6.5,1.5
+    - type: Thruster
+      lastRayCheckClear: True
   - uid: 743
     components:
     - type: Transform
       parent: 1
       pos: 2.5,5.5
-  - uid: 744
-    components:
-    - type: Transform
-      parent: 1
-      pos: 6.5,5.5
+    - type: Thruster
+      lastRayCheckClear: True
 - proto: ThrusterLarge
   entities:
   - uid: 745
@@ -5938,6 +5912,26 @@ entities:
       lastRayCheckClear: True
 - proto: WallPlastitanium
   entities:
+  - uid: 87
+    components:
+    - type: Transform
+      parent: 1
+      pos: 6.5,0.5
+  - uid: 500
+    components:
+    - type: Transform
+      parent: 1
+      pos: 6.5,5.5
+  - uid: 573
+    components:
+    - type: Transform
+      parent: 1
+      pos: 6.5,6.5
+  - uid: 625
+    components:
+    - type: Transform
+      parent: 1
+      pos: 6.5,1.5
   - uid: 749
     components:
     - type: Transform
@@ -6132,6 +6126,17 @@ entities:
       pos: 7.5,6.5
 - proto: WallPlastitaniumDiagonal
   entities:
+  - uid: 80
+    components:
+    - type: Transform
+      parent: 1
+      pos: 6.5,7.5
+  - uid: 501
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 6.5,-0.5
   - uid: 781
     components:
     - type: Transform
@@ -6436,11 +6441,17 @@ entities:
       pos: -0.5,3.5
 - proto: WeaponFlareGunSecurity
   entities:
-  - uid: 835
+  - uid: 742
     components:
     - type: Transform
       parent: 1
-      pos: 0.5160144,-1.3606095
+      pos: 0.5311715,-1.4508952
+    - type: ContainerContainer
+      containers:
+        gun_chamber: !type:ContainerSlot
+          ent: 744
+          showEnts: False
+          occludes: True
 - proto: WeaponTurretFlare
   entities:
   - uid: 836
