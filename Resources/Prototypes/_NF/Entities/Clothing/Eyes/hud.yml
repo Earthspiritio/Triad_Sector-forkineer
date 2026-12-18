@@ -24,7 +24,7 @@
 - type: entity
   parent: [ClothingEyesHudMedical, ClothingEyesHudNfsd]
   id: ClothingEyesHudNfsdMed
-  name: brigmedic hud
+  name: ancient brigmedic hud
   description: An old eye display that looks like a mixture of medical and security huds. # Triad: Whats an NFSD? Never heard of it.
   components:
   - type: Sprite
