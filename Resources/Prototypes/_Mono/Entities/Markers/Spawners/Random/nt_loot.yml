@@ -165,7 +165,7 @@
         - id: SecurityWhistle
         - id: ClothingUniformJumpsuitHoSParadeMale
         - id: ClothingUniformJumpskirtHoSParadeMale # Triad: I cannot for the life of me understand how these are both male, i guess Nanotrasen loved male kilts.
-        - id: RubberStampHoS
+        - id: RubberStampHos
         - id: RubberStampDetective
       - !type:GroupSelector
         weight: 0.05
