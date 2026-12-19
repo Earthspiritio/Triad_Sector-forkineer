@@ -24,7 +24,7 @@
     scale: 1
     shape: hexagon
   - type: TimedDespawn
-    lifetime: 4           # Triad: 1050m~ range
+    lifetime: 4           # Triad: 1050m~ range 
   - type: PointLight
     radius: 3.5
     color: orange
