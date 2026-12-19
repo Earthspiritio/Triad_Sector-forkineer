@@ -87,10 +87,10 @@
   - type: MiningGatheringSoft
   - type: MiningGatheringHard
   - type: TargetSeeking
-    acceleration: 75     # Triad
+    acceleration: 100    # Triad
     detectionRange: 600  # Triad
     scanArc: 40
-    launchSpeed: 25
+    launchSpeed: 25      # Triad
     maxSpeed: 400        # Triad
     trackDelay: 0.2
 
