@@ -8,12 +8,12 @@
   name: LGO-SASM Solarflare
   description: Old station solar arrays laid useless in junkyards across multiple sectors, with this 'vessel' being turned into a missile array, albiet missing a few crucial parts from its service in other sectors.
   price: 90000
-  category: Medium
+  category: Cruiser
   group: Scrap
   shuttlePath: /SharedMaps/_Triad/Shuttles/SCRAP/solarflare.yml
 # guidebookPage: Null
   class:
-  - Scrapyard
+  - Patrol
   engine:
   - Solar
 
@@ -24,7 +24,7 @@
   minPlayers: 0
   stations:
     SolarFlare:
-      stationProto: StandardTriadVessel
+      stationProto: StandardTriadExpeditionaryVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'SolarFlare SCAV{1}'
