@@ -24,7 +24,7 @@
   minPlayers: 0
   stations:
     SolarFlare:
-      stationProto: StandardTriadExpeditionaryVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'SolarFlare SCAV{1}'
