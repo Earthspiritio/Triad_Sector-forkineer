@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Grid
-  engineVersion: 289.0.8
+  engineVersion: 289.0.11
   forkId: ""
   forkVersion: ""
-  time: 12/19/2026 07:32:37
-  entityCount: 991
+  time: 12/23/2026 10:08:07
+  entityCount: 993
 maps: []
 grids:
 - 1
@@ -99,11 +99,6 @@ entities:
     - type: OccluderTree
     - type: ThermalSignature
     - type: SpreaderGrid
-      spreadQueues:
-        Kudzu: []
-        Puddle: []
-        Smoke: []
-        MetalFoam: []
     - type: Shuttle
       dampingModifier: 0.25
     - type: GridPathfinding
@@ -814,6 +809,26 @@ entities:
       - 390
       - 389
       - 391
+  - uid: 992
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-9.5
+    - type: DeviceList
+      devices:
+      - 504
+      - 513
+  - uid: 993
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: -1.5,17.5
+    - type: DeviceList
+      devices:
+      - 502
+      - 511
 - proto: AirCanister
   entities:
   - uid: 4
@@ -854,7 +869,7 @@ entities:
       pos: -0.5,-3.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -22974.053
+      nextStateChange: 0
     - type: DeviceLinkSource
       lastSignals:
         DoorStatus: True
@@ -911,7 +926,7 @@ entities:
         DoorStatus: True
     - type: Door
       state: Opening
-      secondsUntilStateChange: -22841.62
+      nextStateChange: 0
 - proto: AmmoBox12_gaugeFlare
   entities:
   - uid: 16
@@ -4492,6 +4507,9 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: -0.5,20.5
+    - type: DeviceNetwork
+      deviceLists:
+      - 993
     - type: AtmosPipeColor
       color: '#0055CCFF'
   - uid: 503
@@ -4511,6 +4529,9 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: -0.5,-12.5
+    - type: DeviceNetwork
+      deviceLists:
+      - 992
     - type: AtmosPipeColor
       color: '#0055CCFF'
   - uid: 505
@@ -4587,6 +4608,9 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: -0.5,21.5
+    - type: DeviceNetwork
+      deviceLists:
+      - 993
     - type: AtmosPipeColor
       color: '#990000FF'
   - uid: 512
@@ -4605,6 +4629,9 @@ entities:
     - type: Transform
       parent: 1
       pos: -0.5,-13.5
+    - type: DeviceNetwork
+      deviceLists:
+      - 992
     - type: AtmosPipeColor
       color: '#990000FF'
 - proto: GravityGeneratorMini
