@@ -71,9 +71,16 @@
   - PlantTools
   - ContractorBoxSurvival
   - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorUtility
+  - ContractorFun
   - ContractorTrinkets
   - ContractorBureaucracy
   - NFSpeciesSpecific
+  - ContractorFirearm
+  - ContractorMag
+  - ContractorArmorPlates
 
 # The Sector Technician is station-engineer tier. No ID group, keeps the plant ID from starting gear.
 - type: roleLoadout
@@ -94,9 +101,16 @@
   - PlantTools
   - ContractorBoxSurvival
   - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorUtility
+  - ContractorFun
   - ContractorTrinkets
   - ContractorBureaucracy
   - NFSpeciesSpecific
+  - ContractorFirearm
+  - ContractorMag
+  - ContractorArmorPlates
 
 # TFA High Command share one wardrobe; the Representative defaults to full dress, the Intern to the uniform alone.
 - type: roleLoadout

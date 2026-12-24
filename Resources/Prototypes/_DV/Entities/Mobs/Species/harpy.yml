@@ -32,6 +32,25 @@
         type: StrippableBoundUserInterface
       enum.SurgeryUIKey.Key: # Shitmed
         type: SurgeryBui
+      enum.VoiceMimicryUiKey.Key: # Triad
+        type: VoiceMimicryBoundUserInterface
+  - type: VoiceMimicry # Triad : allowed species for harpy to mimic.
+    defaultVoice: Harpy
+    species:
+    - Vulpkanin
+    - Vox
+    - Hydrakin
+    - Avali
+    - Resomi
+    - Moth
+    - Reptilian
+    - Tajaran
+    - Ovinia
+    - IPC
+    - Shadekin
+    - SlimePerson
+    - Human
+    - Feroxi
   - type: Sprite
     scale: 0.9, 0.9
     layers:
@@ -90,6 +109,8 @@
       sprite: _DV/Effects/harpysinger.rsi
       state: singing_music_notes
       visible: false
+    - map: [ "plasmaburn" ] # Triad - plasma burn
+      shader: unshaded
   - type: HumanoidAppearance
     species: Harpy
   - type: Fixtures
@@ -118,7 +139,8 @@
   - type: Speech
     speechSounds: Harpy
     speechVerb: Harpy
-    allowedEmotes: ['Meow', 'Hiss', 'Mew', 'Purr', 'Growl', 'Bark', 'Snarl', 'Whine', 'Howl', 'Awoo', 'Honk', 'HarpyRing', 'HarpyPew', 'HarpyBang', 'Beep', 'HarpyRev', 'HarpyCaw', 'Squish', 'Chitter', 'Squeak', 'Click', 'Belch', 'Squish', Bagawk] # Frontier: add Belch, Squish
+    # allowedEmotes: ['Meow', 'Hiss', 'Mew', 'Purr', 'Growl', 'Bark', 'Snarl', 'Whine', 'Howl', 'Awoo', 'Honk', 'HarpyRing', 'HarpyPew', 'HarpyBang', 'Beep', 'HarpyRev', 'HarpyCaw', 'Squish', 'Chitter', 'Squeak', 'Click', 'Belch', 'Squish', Bagawk] # Frontier: add Belch, Squish
+    allowedEmotes: ['Honk', 'HarpyRing', 'HarpyPew', 'HarpyBang', 'HarpyRev', 'HarpyCaw', 'Click', 'Belch', 'Bagawk', 'Chirp'] # Triad - Non-Harpy emotes now come from VoiceMimicry
   - type: Vocal
     sounds:
       Male: SoundsHarpy
@@ -127,13 +149,26 @@
   - type: LanguageKnowledge # Einstein Engines - Language
     speaks:
     - TauCetiBasic
-    - ValyrianStandard
+    - Birdsong
     understands:
     - TauCetiBasic
-    - ValyrianStandard
+    - Birdsong
+    naturalLanguage: Birdsong
   - type: InstrumentVisuals
   - type: GenericVisualizer
     visuals:
+      enum.CreamPiedVisuals.Creamed:
+        clownedon: # Not 'creampied' bc I can already see Skyrat complaining about conflicts.
+          True: {visible: true}
+          False: {visible: false}
+      enum.PlasmaBurnVisuals.Burning: # Triad start - plasma burn
+        plasmaburn:
+          None:
+            visible: false
+          Burning:
+            sprite: _Triad/Effects/plasma_burns.rsi
+            state: plasma-humanoid
+            visible: true # Triad end - plasma burn
       enum.InstrumentVisuals.Playing:
         enum.InstrumentVisuals.Layer:
           False: {visible: false}
@@ -227,6 +262,8 @@
     - map: [ "enum.HumanoidVisualLayers.Hair" ]
     - map: [ "mask" ]
     - map: [ "head" ]
+    - map: [ "plasmaburn" ] # Triad - plasma burn
+      shader: unshaded
 
 - type: entity
   parent: BaseAction

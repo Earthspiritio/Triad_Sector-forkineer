@@ -74,7 +74,6 @@
         Airloss: -1
 
 - type: entity
-  save: false
   id: MobLaserReflect
   abstract: true
   components:
@@ -397,7 +396,6 @@
     pack: syndicatehumanoidchatter
     minimumWait: 120 # 1 * 2
     maximumWait: 240 # 2 * 60
-    nextAdvertisementTime: 0
   - type: FTLKnockdownImmune
   - type: Respirator
     updateInterval: 99999 # Shouldn't run often, if ever.
@@ -477,7 +475,7 @@
     - DoorBumpOpener
     - CannotSuicide
   - type: FTLKnockdownImmune
-  
+
 # Mono edit - Faction overwriting fix
 # A simpler base for extending existing mobs (e.g. carp, kangaroos, snakes, xenos)
 - type: entity
