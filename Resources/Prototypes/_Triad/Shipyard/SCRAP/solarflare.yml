@@ -13,7 +13,7 @@
   shuttlePath: /SharedMaps/_Triad/Shuttles/SCRAP/solarflare.yml
 # guidebookPage: Null
   class:
-  - Patrol
+  - Scrapyard
   engine:
   - Solar
 
