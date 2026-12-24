@@ -6,7 +6,7 @@
   id: SolarFlare
   parent: BaseVessel
   name: LGO-SASM Solarflare
-  description: Old station solar arrays laid useless in junkyards across multiple sectors, with this 'vessel' being turned into a missile array, albiet missing a few crucial parts from its service in other sectors.
+  description: Old station solar arrays laid useless in junkyards across multiple sectors, with this 'vessel' being turned into a missile array, albiet it seems to have been left in suboptimal shipyard locations.
   price: 90000
   category: Cruiser
   group: Scrap
