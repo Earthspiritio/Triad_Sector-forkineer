@@ -2,7 +2,6 @@
 # Discord: Earthspiritio
 # Note: 2 of 2 Drones for the Nomad, intentionally used as a Bomber craft
 
-
 - type: vessel
   id: Swishbang
   parent: BaseVessel
@@ -33,5 +32,3 @@
         nameGenerator:
           !type:NanotrasenNameGenerator
           prefixCreator: '14'
-      - type: StationJobs
-        availableJobs: {}

@@ -2,7 +2,6 @@
 # Discord: Earthspiritio
 # Note: 1 of 2 Drones for the Nomad, this one is a Fighter craft
 
-
 - type: vessel
   id: Halberd
   parent: BaseVessel
@@ -33,5 +32,3 @@
         nameGenerator:
           !type:NanotrasenNameGenerator
           prefixCreator: '14'
-      - type: StationJobs
-        availableJobs: {}
