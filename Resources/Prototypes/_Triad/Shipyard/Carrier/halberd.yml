@@ -21,7 +21,7 @@
 - type: gameMap
   id: Halberd
   mapName: 'LGO Halberd'
-  mapPath: SharedMaps/_Triad/Shuttles/Carrier/halberd.yml
+  mapPath: /SharedMaps/_Triad/Shuttles/Carrier/halberd.yml
   minPlayers: 0
   stations:
     Halberd:
