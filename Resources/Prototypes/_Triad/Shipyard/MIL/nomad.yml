@@ -10,7 +10,7 @@
   price: 1000000 # million
   category: Capital
   group: Military
-  shuttlePath: SharedMaps/_Triad/Shuttles/MIL/nomad.yml
+  shuttlePath: /SharedMaps/_Triad/Shuttles/MIL/nomad.yml
   guidebookPage: Null
   class:
   - Patrol
