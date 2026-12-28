@@ -4,8 +4,8 @@ meta:
   engineVersion: 289.0.11
   forkId: ""
   forkVersion: ""
-  time: 12/23/2026 12:43:49
-  entityCount: 2507
+  time: 12/28/2026 12:59:37
+  entityCount: 2508
 maps: []
 grids:
 - 1
@@ -12187,6 +12187,13 @@ entities:
     - type: Transform
       parent: 1
       pos: -5.368671,-21.563606
+- proto: NFHolopadShip
+  entities:
+  - uid: 2508
+    components:
+    - type: Transform
+      parent: 1
+      pos: 2.5,0.5
 - proto: NomadCarrierComputer
   entities:
   - uid: 907

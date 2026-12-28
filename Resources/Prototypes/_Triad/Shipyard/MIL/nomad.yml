@@ -20,14 +20,14 @@
 - type: gameMap
   id: Nomad
   mapName: 'LGO-ACTC Nomad'
-  mapPath: SharedMaps/_Triad/Shuttles/MIL/nomad.yml
+  mapPath: /SharedMaps/_Triad/Shuttles/MIL/nomad.yml
   minPlayers: 0
   stations:
     Nomad:
       stationProto: StandardTriadExpedVessel
       gridComponents:
       - type: VesselInfo
-        description: "'Fighting fire with fire' using drones."
+        description: "A flagship model of ship, now your path to drone combat."
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Nomad MIL{1}'
