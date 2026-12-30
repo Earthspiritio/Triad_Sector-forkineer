@@ -7,7 +7,7 @@
   parent: BaseVessel
   name: LGO Swishbang
   description: A drone designed with heavy ordenance in mind, baring two Vesperas and two munitions bays, thus the Swish and the Bang.
-  price: 25000
+  price: 1850000
   category: Cutter
   group: Custom
   mapchecker_group_override: Shipyard  # Treat this as a Shipyard vessel for mapchecker purposes

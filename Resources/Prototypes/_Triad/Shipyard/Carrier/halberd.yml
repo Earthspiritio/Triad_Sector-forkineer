@@ -7,7 +7,7 @@
   parent: BaseVessel
   name: LGO Halberd
   description: A drone designed to chase after smaller, lightly armoured targets with its dual Draupnirs and main cannon.
-  price: 15000
+  price: 145000
   category: Cutter
   group: Custom
   mapchecker_group_override: Shipyard  # Treat this as a Shipyard vessel for mapchecker purposes
